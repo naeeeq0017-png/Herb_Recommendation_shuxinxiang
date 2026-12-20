@@ -1,0 +1,9 @@
+{
+  "features/herb_bge.npz": "d2f535db59b855908cb545b2a3c260715b61101bcb7ed085bae06a849bbb5343",
+  "features/symptom_bge.npz": "48a060c89bb0724b373f28eb75e80c5392d20f474c3d11aa6ab01f8c42501053",
+  "data/items.csv": "33dfa5ac8db3ee3de672a4a602d00d7d24e0c378265004dd30fbd60513ff77db",
+  "data/symptoms.csv": "35bfa881cce8409b5922afc1804015269928c3cf84673b6620b1b4f0fe6f1141",
+  "data/test.csv": "5af1c1621e7c8547a0e2a513fc3d57a21ffdf9f6dc9423158540028e087439dc",
+  "data/train_interactions.csv": "bd5f46e52877b32c3ea540bb666f3c51bec4490f9c3b5314a610a7418838d40c",
+  "data/user_features.csv": "71d69954b96f8b3463e7fbc58b12d3b8ed460301be7d27677c846f22c5a52b7c"
+}
